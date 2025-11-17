@@ -1,0 +1,84 @@
+.resultat {
+  margin-top: 20px;
+}
+
+.card {
+  background-color: #f0f8ff;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  text-align: left;
+}
+
+.card img {
+  vertical-align: middle;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+/* Transition douce */
+body {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* ☀️ Soleil */
+body.sunny {
+  background: linear-gradient(to bottom, #ffe259, #ffa751);
+  color: #222;
+}
+
+/* ⛅ Nuageux */
+body.cloudy {
+  background: linear-gradient(to bottom, #757f9a, #d7dde8);
+  color: #222;
+}
+
+/* 🌧️ Pluie */
+body.rainy {
+  background: linear-gradient(to bottom, #4e54c8, #8f94fb);
+  color: #fff;
+}
+
+/* 🌩️ Orage */
+body.stormy {
+  background: linear-gradient(to bottom, #232526, #414345);
+  color: #f1f1f1;
+}
+
+/* ❄️ Neige */
+body.snowy {
+  background: linear-gradient(to bottom, #e0eafc, #cfdef3);
+  color: #222;
+}
+
+/* 🌙 Nuit */
+body.night {
+  background: linear-gradient(to bottom, #141e30, #243b55);
+  color: #fff;
+}
+/* Thème par défaut avant recherche */
+body.default-theme {
+    background: linear-gradient(to right, #6dd5fa, #2980b9);
+    color: #fff;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Card initiale */
+.card {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
